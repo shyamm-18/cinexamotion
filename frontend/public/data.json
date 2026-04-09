@@ -1,0 +1,143 @@
+{
+  "hero": {
+    "title": "we create cinematic stories",
+    "subtitle": "Professional Video Editing • Color Grading • Motion Graphics"
+  },
+  "about": {
+    "description": "CinexaMotion is where creativity meets cinematic excellence. We specialize in transforming raw footage into immersive visual narratives that inspire, engage and convert. With precision editing, advanced motion graphics and professional color grading, we deliver industry-level results tailored to your brand's identity. We don't just edit videos — we create visual impact."
+  },
+  "services": [
+    { "title": "Documentary Video Editing", "icon": "🎬" },
+    { "title": "Wedding Film Editing", "icon": "💍" },
+    { "title": "Commercial Ads", "icon": "📺" },
+    { "title": "Social Media Reels", "icon": "📱" },
+    { "title": "Video Editing", "icon": "🎥" },
+    { "title": "Photo Editing", "icon": "📸" },
+    { "title": "Graphic Designing", "icon": "🎨" },
+    { "title": "Content / Script Editing", "icon": "✍️" },
+    { "title": "Audio Editing", "icon": "🎧" }
+  ],
+  "portfolio": {
+    "beforeAfter": {
+      "before": "videos/before.mp4",
+      "after": "videos/before.mp4"
+    },
+    "clientProjects": [
+      {
+        "title": "Corporate Promo Video",
+        "video": ""
+      },
+      {
+        "title": "Wedding Highlight Film",
+        "video": "videos/work2.mp4"
+      },
+      {
+        "title": "Music Video Edit",
+        "video": "videos/work3.mp4"
+      }
+    ],
+    "demoVideos": [
+      "videos/demo1.mp4",
+      "videos/demo2.mp4"
+    ]
+  },
+  "stats": [
+    { "target": 500, "label": "Projects Completed", "prefix": "", "suffix": "+" },
+    { "target": 5, "label": "Years Experience", "prefix": "", "suffix": "+" },
+    { "target": 100, "label": "Client Satisfaction", "prefix": "", "suffix": "%" },
+    { "target": "Fast", "label": "Delivery & Support", "isText": true }
+  ],
+  "pricing": [
+    {
+      "plan": "Basic Plan",
+      "price": "₹399 / Project",
+      "features": [
+        "Basic Video Editing",
+        "Simple Transitions",
+        "HD Export",
+        "1 Revision"
+      ],
+      "popular": false
+    },
+    {
+      "plan": "Standard Plan",
+      "price": "₹999 / Project",
+      "features": [
+        "Cinematic Editing",
+        "Color Grading",
+        "Sound Design",
+        "2 Revisions"
+      ],
+      "popular": true
+    },
+    {
+      "plan": "Premium Plan",
+      "price": "₹2,999 / Project",
+      "features": [
+        "Advanced Cinematic Edit",
+        "Motion Graphics",
+        "4K Export",
+        "3 Revisions"
+      ],
+      "popular": false
+    },
+    {
+      "plan": "Custom Quote",
+      "price": "Flexible Pricing",
+      "features": [
+        "Tailored Project Plan",
+        "Dedicated Editor",
+        "Full Creative Control"
+      ],
+      "popular": false
+    }
+  ],
+  "blog": [
+    {
+      "title": "Editing Tips",
+      "icon": "🎬",
+      "description": "Learn professional editing tricks, cinematic transitions and workflow optimization tips used by industry experts.",
+      "link": "#"
+    },
+    {
+      "title": "Software Tutorials",
+      "icon": "💻",
+      "description": "Step-by-step tutorials for Premiere Pro, After Effects, DaVinci Resolve and other professional tools.",
+      "link": "#"
+    },
+    {
+      "title": "Industry Updates",
+      "icon": "🌍",
+      "description": "Stay updated with latest video production trends, AI editing tools and creative industry news.",
+      "link": "#"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Dheeraj Jakhar",
+      "rating": 5,
+      "text": "CinexaMotion transformed our wedding film into a cinematic masterpiece."
+    },
+    {
+      "name": "Suman Bishnoi",
+      "rating": 4,
+      "text": "Amazing editing quality and fast delivery."
+    },
+    {
+      "name": "Vikram Kumar",
+      "rating": 5,
+      "text": "Professional team with creative vision."
+    }
+  ],
+  "contact": {
+    "location": "Jaipur, Rajasthan, India",
+    "phone": "+91 9216497682",
+    "email": "cinexamotion@gmail.com",
+    "socials": {
+      "instagram": "https://instagram.com/cinexamotion",
+      "twitter": "https://twitter.com/cinexamotion",
+      "telegram": "https://t.me/cinexamotion",
+      "pinterest": "https://pinterest.com/cinexamotion"
+    }
+  }
+}

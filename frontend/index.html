@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CinexaMotion - Creative Editing Studio</title>
+    
+    <!-- SEO -->
+    <meta name="description" content="CinexaMotion - Professional Cinematic Video Editing Studio. Wedding Films, Ads, Reels & More.">
+    <meta name="keywords" content="Video Editing, Wedding Editing, Cinematic Editor, Reels Editing">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="CinexaMotion - Creative Editing Studio">
+    <meta property="og:description" content="Professional Cinematic Video Editing Services">
+    <meta property="og:image" content="/images/preview.jpg">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/images/favicon.png" />
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Outfit is highly modern and futuristic -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  </head>
+  <body style="background-color: #02050E; color: #ffffff; margin: 0; padding: 0; overflow-x: hidden;">
+    <!-- CINEMATIC PRELOADER -->
+    <div id="loader" style="position:fixed; top:0; left:0; width:100vw; height:100vh; background:#02050E; z-index:9999; display:flex; flex-direction: column; align-items:center; justify-content:center; overflow:hidden;">
+        
+        <!-- Background Glow Rings -->
+        <div class="ring ring-1"></div>
+        <div class="ring ring-2"></div>
+
+        <!-- Animated Text -->
+        <div class="loader-text">
+            <span style="color: #b000ff; text-shadow: 0 0 8px rgba(176, 0, 255, 0.8);">CINEXA</span><span class="neon-text">MOTION</span>
+        </div>
+        
+        <script>
+            // Simple Bulletproof Timeline
+            window.cinexaContext = {
+                appReady: false,
+                forceOpen: function() {
+                    const loader = document.getElementById("loader");
+                    if (loader) {
+                        loader.style.opacity = '0';
+                        loader.style.transform = 'scale(1.2)';
+                        loader.style.pointerEvents = 'none';
+                        setTimeout(() => { loader.remove(); }, 800);
+                    }
+                }
+            };
+
+            function playCuteWelcomeVoice() {
+                if(!window.speechSynthesis) return;
+                
+                const synth = window.speechSynthesis;
+                const msg = new SpeechSynthesisUtterance("Welcome to, Cinexa Motion");
+                
+                // Set to cute girl voice
+                const setVoice = () => {
+                     const voices = synth.getVoices();
+                     const female = voices.find(v => v.name.includes("Female") || v.name.includes("Samantha") || v.name.includes("Google UK English Female") || v.name.includes("Microsoft Zira"));
+                     if (female) msg.voice = female;
+                };
+                if (synth.getVoices().length) setVoice();
+                else synth.onvoiceschanged = setVoice;
+
+                msg.rate = 1.0;
+                msg.pitch = 1.6; // High pitch for cute voice
+                msg.volume = 1;
+                
+                synth.speak(msg);
+            }
+
+            // Timeline:
+            // 0ms: Page loads, text starts tracking-in animation (takes 1.5s)
+            // 1500ms: Speak "Welcome to CinexaMotion"
+            // 3500ms(ish): Speech finishes, hide loader.
+            
+            setTimeout(() => {
+                // Attempt to play sound automatically
+                playCuteWelcomeVoice();
+                
+                // Wait another 2 seconds for the sound to finish, then guarantee force open
+                setTimeout(() => {
+                    window.cinexaContext.forceOpen();
+                }, 2000);
+                
+            }, 1000); // Trigger sound 1s after initial load
+
+            // Fallback: Click anywhere attempts to play sound if browser blocked it, and forces open
+            document.body.addEventListener('click', () => {
+                if (!document.getElementById("loader")) return;
+                playCuteWelcomeVoice();
+                window.cinexaContext.forceOpen();
+            }, { once: true });
+        </script>
+        
+        <!-- Motion Graphics Element -->
+        <div class="motion-loader">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+
+        <style>
+            /* Rings */
+            .ring { position: absolute; border-radius: 50%; transform: translate(-50%, -50%); top: 50%; left: 50%; border: 1px solid rgba(0, 240, 255, 0.1); }
+            .ring-1 { width: 300px; height: 300px; animation: pulseRing 3s ease-in-out infinite alternate; box-shadow: inset 0 0 40px rgba(0, 240, 255, 0.05); }
+            .ring-2 { width: 450px; height: 450px; border: 1px dashed rgba(176, 0, 255, 0.2); animation: spinRing 20s linear infinite; }
+            
+            @keyframes pulseRing { 0% { transform: translate(-50%, -50%) scale(0.8); opacity: 0.5; } 100% { transform: translate(-50%, -50%) scale(1.2); opacity: 1; } }
+            @keyframes spinRing { 0% { transform: translate(-50%, -50%) rotate(0deg); } 100% { transform: translate(-50%, -50%) rotate(360deg); } }
+
+            /* Text Animation */
+            .loader-text {
+                font-family: 'Outfit', sans-serif;
+                color: #fff;
+                font-size: clamp(2rem, 5vw, 4rem);
+                font-weight: 800;
+                letter-spacing: 12px;
+                margin-bottom: 2rem;
+                z-index: 10;
+                animation: tracking-in 1.5s cubic-bezier(0.215, 0.610, 0.355, 1.000) both;
+            }
+            .neon-text {
+                color: #00f0ff;
+                text-shadow: 0 0 8px rgba(0, 240, 255, 0.8);
+                animation: flicker 2s linear infinite;
+            }
+            @keyframes tracking-in {
+                0% { letter-spacing: -0.5em; opacity: 0; filter: blur(12px); transform: scale(1.2); }
+                100% { letter-spacing: 12px; opacity: 1; filter: blur(0); transform: scale(1); }
+            }
+            @keyframes flicker {
+                0%, 19.999%, 22%, 62.999%, 64%, 64.999%, 70%, 100% { opacity: 1; text-shadow: 0 0 8px rgba(0, 240, 255, 0.8); }
+                20%, 21.999%, 63%, 63.999%, 65%, 69.999% { opacity: 0.8; text-shadow: none; }
+            }
+
+            /* Sound Wave Bars */
+            .motion-loader { display: flex; gap: 8px; z-index: 10; align-items: center; }
+            .bar { width: 4px; background: #b000ff; border-radius: 4px; animation: bounceBar 1s ease-in-out infinite; box-shadow: 0 0 10px #b000ff; }
+            .bar:nth-child(1) { height: 15px; animation-delay: 0.1s; }
+            .bar:nth-child(2) { height: 35px; animation-delay: 0.2s; }
+            .bar:nth-child(3) { height: 50px; animation-delay: 0.3s; background: #00f0ff; box-shadow: 0 0 15px #00f0ff; }
+            .bar:nth-child(4) { height: 35px; animation-delay: 0.4s; }
+            .bar:nth-child(5) { height: 15px; animation-delay: 0.5s; }
+            
+            @keyframes bounceBar { 0%, 100% { transform: scaleY(0.4); opacity: 0.5; } 50% { transform: scaleY(1.2); opacity: 1; } }
+            
+            /* Fade Out Transition */
+            #loader { transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+        </style>
+    </div>
+    
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    
+  </body>
+</html>
